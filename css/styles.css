@@ -55,6 +55,7 @@ strong{font-weight:640}
 .section{padding:2.8rem 0 1.2rem}
 .section-hero{padding-top:3.6rem}
 .eyebrow{margin:0 0 1rem;font:600 .82rem/1.4 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.eyebrow+h1,.eyebrow+h2{margin-top:0}
 .section h1{font-size:clamp(2.6rem,6vw,4.2rem);font-weight:660;letter-spacing:-.03em;line-height:1.03}
 .hero-sub{font:560 clamp(1.15rem,2.2vw,1.45rem)/1.35 var(--f-head);color:var(--accent);margin:.9rem 0 1.4rem}
 .lead{font-size:1.16rem;line-height:1.68;color:var(--ink-soft);max-width:64ch}
@@ -188,8 +189,9 @@ strong{font-weight:640}
 @media (max-width:719px){
   :root{--pad:1.15rem}
   body{font-size:.97rem}
-  .section{padding-top:2.2rem}
-  .section-hero{padding-top:2.4rem}
+  .section{padding-top:1.9rem}
+  .section-hero{padding-top:2.1rem}
+  .eyebrow{margin-bottom:.55rem}
   h1,.section h1{font-size:2.2rem}
   h2{margin-top:1.9rem;font-size:1.58rem}
   h3{margin-top:1.7rem;font-size:1.18rem}
@@ -204,25 +206,32 @@ strong{font-weight:640}
   .key-facts>div:nth-child(even){padding-left:0}
   .phase-results,.t-cols{grid-template-columns:1fr}
   /* barre d'outils : filtres sur une ligne défilante, compteur et bouton sur la même ligne */
-  .toolbar{position:static}
+  .toolbar{position:static;margin:1.1rem 0 .7rem}
   .toolbar-row{gap:.55rem}
-  .owner-chips{flex-wrap:nowrap;overflow-x:auto;flex-basis:100%;padding-bottom:.2rem;scrollbar-width:none}
+  .owner-chips{flex-wrap:nowrap;overflow-x:auto;flex-basis:100%;padding:0 .5rem .25rem 0;scrollbar-width:none}
   .owner-chips::-webkit-scrollbar{display:none}
   .owner-chips button{flex:none;min-height:44px}
   .task-count{margin-left:0}
   #toggle-all{margin-left:auto;min-height:44px}
   .ghost-button{min-height:44px}
+  .strategy{padding:1.35rem 0 1rem}
+  .phase{margin-top:2rem}
+  .task{margin:.65rem 0}
   .task>summary{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"title title chev" "owner due prio";gap:.3rem .8rem;padding:.85rem 1rem}
   .t-prio{text-align:left}
   .task{scroll-margin-top:calc(var(--header-h) + 16px)}
   .t-body{padding:.2rem 1rem 1.1rem}
   .t-meta{gap:.35rem 1.1rem;font-size:.9rem}
-  .decision-box{padding:1.3rem 1.2rem}
+  .decision-box{padding:1.3rem 1.2rem;margin:1.6rem 0 .8rem}
   .print-button{display:none}
-  .back-top{width:42px;height:42px;right:.8rem;bottom:.8rem}
+  .back-top{display:none}
+  .table-wrap{margin:1rem 0 1.25rem}
+  .site-footer{margin-top:2.5rem;padding-top:1.8rem}
   /* tableaux : en-têtes qui passent à la ligne, budget lisible sans défilement horizontal */
   .data-table{font-size:.9rem}
   .data-table td,.data-table th{padding:.58rem .7rem}
+  .data-table td{overflow-wrap:anywhere}
+  .budget-table td{overflow-wrap:normal}
   .data-table th{white-space:normal}
   /* budget : tableau transformé en liste étiquetée, aucun défilement horizontal */
   .budget-table thead{display:none}
