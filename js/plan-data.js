@@ -4,7 +4,7 @@
 window.PLAN = {
   phases: [
     {
-      n: "Stratégie et préparation", s: "2026-12-21", e: "2026-12-27",
+      n: "Stratégie et préparation", s: "2026-12-22", e: "2026-12-27",
       intro: "Comprendre l'essentiel du règlement, comparer les trois stratégies et choisir ensemble — avant de concevoir. Le démarrage est fixé au 22 décembre : le 20 et 21 déc sont des jours de voyage.",
       results: ["Règles essentielles comprises et questions prioritaires envoyées", "Trois stratégies comparées avec les critères de l'équipe", "Propositions mécaniques par stratégie", "Audit du dépôt fosa-solution : ce qui est réutilisable", "Décision de stratégie prise en réunion le 27 décembre"]
     },
@@ -31,7 +31,7 @@ window.PLAN = {
   ],
   tasks: [
     // ---- Phase 1 ----
-    { id:"T01", phase:1, t:"Étudier les règles essentielles et leurs conséquences", own:"Johny", collab:"Mpiaro (géométrie, arène), Edinah (radio, sécurité)", rev:"Edinah", s:"2026-12-21", e:"2026-12-24", prio:"haute",
+    { id:"T01", phase:1, t:"Étudier les règles essentielles et leurs conséquences", own:"Johny", collab:"Mpiaro (géométrie, arène), Edinah (radio, sécurité)", rev:"Edinah", s:"2026-12-22", e:"2026-12-24", prio:"haute",
       steps:["Lire le règlement v1.0 en entier, figures du PDF comprises","Relever pour chaque règle son impact sur le robot (dimensions, prise du drapeau, commande, sécurité)","Lister ce que le règlement ne dit pas et ne peut pas trancher seul","Rédiger les questions prioritaires aux organisateurs et les envoyer"],
       deliv:["Fiche « règle → conséquence pour le robot » (2 pages)","Liste de questions envoyée aux organisateurs, avec les réponses reçues"], dep:"",
       refs:[["Site officiel RoboNexus","https://robonexus.org"]] },
@@ -43,7 +43,7 @@ window.PLAN = {
       steps:["Esquisser l'architecture commune aux trois stratégies (socle)","Préciser ce qui change selon la stratégie : masse, rapport de réduction, pince, caméra éventuelle","Vérifier les enveloppes : départ, hauteur sous l'obstacle, largeur non extensible","Estimer l'effort de fabrication de chaque variante"],
       deliv:["Croquis cotés de l'architecture commune et des variantes","Note « ce qui dépend de la stratégie » pour la réunion du 27"], dep:"T01",
       refs:[["FreeCAD — documentation officielle","https://wiki.freecad.org/Main_Page"]] },
-    { id:"T04", phase:1, t:"Auditer le dépôt fosa-solution et l'expérience de Dakar", own:"Johny", collab:"Edinah", rev:"Edinah", s:"2026-12-21", e:"2026-12-26", prio:"haute",
+    { id:"T04", phase:1, t:"Auditer le dépôt fosa-solution et l'expérience de Dakar", own:"Johny", collab:"Edinah", rev:"Edinah", s:"2026-12-22", e:"2026-12-26", prio:"haute",
       steps:["Inventorier les packages et modules du dépôt fosa-solution","Lire ou lancer le code clé : navigation, localisation, perception, Gazebo","Classer chaque module : réutilisable tel quel, adaptable, ou à écarter","Esquisser l'architecture logicielle RoboNexus v0 à partir de cet inventaire"],
       deliv:["Inventaire classé des modules existants, avec leur état réel","Architecture logicielle v0 proposée (avant choix de stratégie)"], dep:"",
       refs:[["Documentation ROS 2","https://docs.ros.org/en/rolling/"],["Documentation Gazebo","https://gazebosim.org/"]] },
