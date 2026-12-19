@@ -253,9 +253,12 @@ strong{font-weight:640}
   .comp-table td:first-child{overflow-wrap:normal}
   .video-table{table-layout:fixed;font-size:.88rem}
   .video-table td{overflow-wrap:normal}
-  .video-table th:nth-child(1){width:25%}
+  .video-table td:first-child{font-size:.82rem}
+  .video-table th:nth-child(1){width:26%}
   .video-table th:nth-child(2){width:32%}
-  .video-table th:nth-child(3){width:43%}
+  .video-table th:nth-child(3){width:42%}
+  .video-table th:nth-child(n+2),.video-table td:nth-child(n+2){border-left:1px solid var(--line)}
+  .video-table th:nth-child(2),.video-table td:nth-child(2){padding-left:.85rem}
   /* budget : tableau transformé en liste étiquetée, aucun défilement horizontal */
   .budget-table thead{display:none}
   .budget-table,.budget-table tbody{display:block}
