@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoboNexus 2027 — Planning de préparation</title>
+<meta name="description" content="Planning de préparation au RoboNexus World Championship 2027 (Tactical Capture the Flag) : vidéo d'évaluation, stratégie, conception des deux robots, système intelligent, calendrier et budget.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232e2a26'/%3E%3Cpath d='M10 6v21' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M12 7h12l-3.5 4.5L24 16H12z' fill='%23c15f2e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+<a class="skip-link" href="#apercu">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#apercu">RoboNexus <span>2027</span></a>
+    <button type="button" class="menu-button" id="menu-button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+      <a href="#apercu" data-nav="apercu">Vue d'ensemble</a>
+      <a href="#strategie" data-nav="strategie">Stratégie</a>
+      <a href="#robot" data-nav="robot">Robot et composants</a>
+      <a href="#systeme-intelligent" data-nav="systeme-intelligent">Système intelligent</a>
+      <a href="#planning" data-nav="planning">Planning</a>
+      <a href="#budget" data-nav="budget">Budget</a>
+    </nav>
+    <button type="button" class="print-button js-print">Imprimer</button>
+  </div>
+</header>
+
+<main>
+  <!-- 01 — Vue d'ensemble -->
+  <section class="section section-hero" id="apercu" aria-labelledby="titre-apercu">
+    <div class="reading">
+      <p class="eyebrow">01 — Vue d'ensemble</p>
+      <h1 id="titre-apercu">RoboNexus 2027</h1>
+      <p class="hero-sub">Tactical Capture the Flag — KFUPM, Dhahran, 20–22 mars 2027</p>
+      <p class="lead">Nous concevons, fabriquons et testons deux robots pour jouer en alliance. Ce planning dit quoi produire, dans quel ordre, avec qui et pour quelle échéance — le détail technique se cherche ensuite, tâche par tâche.</p>
+
+      <dl class="key-facts">
+        <div>
+          <dt>Première échéance</dt>
+          <dd>Vidéo d'évaluation<small>à soumettre du 28 décembre 2026 au 7 janvier 2027 — version finale interne le 6 janvier</small></dd>
+        </div>
+        <div>
+          <dt>Prochaine échéance du planning</dt>
+          <dd id="next-ech">Décision de stratégie — 27 décembre 2026<small>réunion d'équipe</small></dd>
+        </div>
+        <div>
+          <dt>L'équipe</dt>
+          <dd>Johny · Mpiaro · Edinah<small>chef d'équipe — mécanique et CAD — électronique et communication</small></dd>
+        </div>
+        <div>
+          <dt>Compétition</dt>
+          <dd>20–22 mars 2027<small>KFUPM, Dhahran, Arabie saoudite</small></dd>
+        </div>
+      </dl>
+
+      <h2>Les grandes étapes</h2>
+      <ol class="steps-overview">
+        <li><a href="#phase-1"><strong>21–27 décembre — Choisir notre stratégie.</strong></a> Comprendre les règles essentielles, comparer les trois approches, auditer notre travail antérieur, décider ensemble. (Démarrage le 21 : le 20 est un jour de voyage.)</li>
+        <li><a href="#phase-2"><strong>28 décembre–7 janvier — Concevoir et préparer la vidéo.</strong></a> Architecture du robot, premiers CAD, composants comparés, premier budget — puis la vidéo d'évaluation.</li>
+        <li><a href="#phase-3"><strong>8–20 janvier — Finaliser et commander.</strong></a> CAD final, schémas électroniques, budget actualisé, commandes par lots après la confirmation officielle de mi-janvier.</li>
+        <li><a href="#phase-4"><strong>20 janvier–28 février — Fabriquer et développer.</strong></a> Deux robots construits et programmés ; premier robot opérationnel vers le 22 février, le second vers le 28 février.</li>
+        <li><a href="#phase-5"><strong>1er–16 mars — Intégrer et tester.</strong></a> Matchs complets à deux robots, fiabilisation, inspection — et gel de conception le 8 mars.</li>
+      </ol>
+
+      <h2>Notre objectif pour la vidéo d'évaluation</h2>
+      <p>La vidéo (28 décembre–7 janvier) est notre première échéance réelle : c'est elle qui valide notre participation. Tout le travail de décembre et début janvier prépare ces sept parties, dans cet ordre :</p>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th scope="col">Durée</th><th scope="col">Partie</th><th scope="col">Ce que nous devons préparer</th></tr></thead>
+          <tbody>
+            <tr><td class="nowrap">0:00 – 0:40</td><td>Présentation</td><td>FOSA, IT University, membres et expérience</td></tr>
+            <tr><td class="nowrap">0:40 – 1:40</td><td>Stratégie</td><td>Compréhension du challenge et stratégie des deux robots</td></tr>
+            <tr><td class="nowrap">1:40 – 3:00</td><td>Conception</td><td>Modèles CAD, dimensions, châssis et mécanismes</td></tr>
+            <tr><td class="nowrap">3:00 – 4:10</td><td>Électronique</td><td>Moteurs, contrôleurs, capteurs, batteries</td></tr>
+            <tr><td class="nowrap">4:10 – 5:20</td><td>Système intelligent</td><td>ROS 2, navigation, perception, communication</td></tr>
+            <tr><td class="nowrap">5:20 – 6:20</td><td>Réalisation</td><td>Budget, disponibilité des composants et calendrier</td></tr>
+            <tr><td class="nowrap">6:20 – 7:00</td><td>Démonstration et conclusion</td><td>Simulation, prototype ou mécanisme fonctionnel</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note-line">La préparation de la vidéo est détaillée dans les tâches <a href="#task-T13">T13</a> (visuels et script) et <a href="#task-T14">T14</a> (production et soumission) du planning.</p>
+
+      <h2>À confirmer avant de figer la conception</h2>
+      <ul class="plain-list">
+        <li><strong>Version définitive du règlement</strong> et ses figures (positions initiales, ouverture du Safe Cylinder, géométrie de l'obstacle central) : à vérifier dans le PDF officiel.</li>
+        <li><strong>Confirmation officielle attendue vers la mi-janvier</strong> : elle conditionne les engagements financiers importants (voir <a href="#task-T17">T17</a>).</li>
+        <li><strong>Questions bloquantes aux organisateurs</strong> : nombre de robots exigé en cas de panne, masse maximale, batteries autorisées, bandes radio permises. Elles sont envoyées dès la phase 1 (<a href="#task-T01">T01</a>).</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 02 — Stratégie -->
+  <section class="section" id="strategie" aria-labelledby="titre-strategie">
+    <div class="reading">
+      <p class="eyebrow">02 — Stratégie</p>
+      <h2 id="titre-strategie">Trois façons de jouer le même match</h2>
+      <p class="lead">Le match se joue à deux robots contre deux robots, en trois minutes : 45 secondes autonomes, puis 2 minutes 15 pilotées. Quatorze drapeaux sont en jeu ; au plus neuf peuvent compter (trois zones valides, trois drapeaux par zone). Ranger un de ses drapeaux vaut +2 ; voler un drapeau adverse déjà marqué vaut +4 pour soi et −2 pour l'adversaire — un écart net de 6 points.</p>
+
+      <article class="strategy">
+        <p class="strategy-kicker">Stratégie A</p>
+        <h3>Banquier fiable</h3>
+        <dl class="strategy-grid">
+          <div><dt>Principe</dt><dd>Marquer vite et sûrement ses sept drapeaux, réserver deux places pour des vols opportunistes, et ne pas se mettre en danger.</dd></div>
+          <div><dt>Rôle de chaque robot</dt><dd>Deux robots identiques. En autonome, chacun range deux drapeaux par trajectoire scriptée. En piloté, l'un range et garde ; l'autre range puis tente un ou deux vols.</dd></div>
+        </dl>
+        <div class="strategy-lists">
+          <div><h4>Forces</h4><ul><li>Un seul design en deux exemplaires : fabrication simple, pièces communes</li><li>Fiabilité élevée, peu de réglages fins</li><li>La moins chère et la plus rapide à réaliser</li></ul></div>
+          <div><h4>Risques</h4><ul><li>La moins ambitieuse des trois</li><li>Face à un adversaire qui vole beaucoup, chaque drapeau perdu coûte un écart net de 6 points</li></ul></div>
+        </div>
+        <p class="strategy-meta"><strong>Conséquences sur la conception :</strong> plateforme commune, rapport de réduction unique, pas de lest, vision facultative. <span class="muted">Coût estimé (budget recommandé) : 1 231 USD. Risque d'échec : faible. Potentiel estimé : ~17 points (modèle non testé).</span></p>
+      </article>
+
+      <article class="strategy">
+        <p class="strategy-kicker">Stratégie B</p>
+        <h3>Raid</h3>
+        <dl class="strategy-grid">
+          <div><dt>Principe</dt><dd>Maximiser les écarts nets de +6 : voler vite, y compris pendant les 45 premières secondes autonomes (5 points par vol réussi à ce moment-là).</dd></div>
+          <div><dt>Rôle de chaque robot</dt><dd>Un « Raider » léger et rapide (profil bas, caméra) qui enchaîne les vols, et un robot standard qui range ses drapeaux et reprend ce qui a été volé. En autonome, le Raider tente deux vols pendant que l'autre range.</dd></div>
+        </dl>
+        <div class="strategy-lists">
+          <div><h4>Forces</h4><ul><li>Le plus fort potentiel de score : chaque vol réussi pèse trois fois un rangement</li><li>Capacité visée : cinq vols et quatre drapeaux propres</li></ul></div>
+          <div><h4>Risques</h4><ul><li>Risque d'échec élevé : pénalités, vols ratés, robot immobilisé</li><li>La perception doit fonctionner sous l'éclairage de l'arène — difficile à tester sans adversaire</li><li>Exige une bonne maîtrise logicielle (vision, machine à états)</li></ul></div>
+        </div>
+        <p class="strategy-meta"><strong>Conséquences sur la conception :</strong> deux robots différents, caméra et perception nécessaires, mécanique de préhension plus rapide. <span class="muted">Coût estimé : ~1 415 USD (+15 %). Risque d'échec : élevé. Potentiel estimé : ~23 points (modèle non testé).</span></p>
+      </article>
+
+      <article class="strategy">
+        <p class="strategy-kicker">Stratégie C</p>
+        <h3>Forteresse</h3>
+        <dl class="strategy-grid">
+          <div><dt>Principe</dt><dd>Interdire les vols : un robot lourd, bas et proche de ses zones range en sécurité, reprend les drapeaux volés et tient la défense.</dd></div>
+          <div><dt>Rôle de chaque robot</dt><dd>Un robot « Warden » lourd au centre de gravité très bas, qui garde et reprend ; un robot standard qui range puis tente un vol opportuniste en fin de match. En autonome, chacun range deux drapeaux.</dd></div>
+        </dl>
+        <div class="strategy-lists">
+          <div><h4>Forces</h4><ul><li>Bonne fiabilité mécanique</li><li>Réduit le score d'un adversaire offensif en reprenant ses vols</li></ul></div>
+          <div><h4>Risques</h4><ul><li>Inutile si l'adversaire ne vole pas</li><li>La garde passive est limitée par le règlement (pénalités R-05 et R-06) : la défense doit rester mobile</li><li>Le robot lourd consomme davantage</li></ul></div>
+        </div>
+        <p class="strategy-meta"><strong>Conséquences sur la conception :</strong> deux masses et deux rapports de réduction différents, lest bas, pince renforcée pour le Warden. <span class="muted">Coût estimé : ~1 354 USD (+10 %). Risque d'échec : moyen. Potentiel estimé : ~18 points (modèle non testé).</span></p>
+      </article>
+
+      <div class="decision-box">
+        <h3>Décision collective de l'équipe — 27 décembre</h3>
+        <p>La stratégie se choisit en réunion, le <strong>27 décembre 2026</strong> (<a href="#task-T05">T05</a>). Nous pouvons retenir A, B ou C, combiner certaines idées, ou décider une autre approche : la recommandation initiale du planning — démarrer sur la plateforme commune de A en gardant le chemin vers B ouvert — n'est qu'une piste de travail, pas une décision.</p>
+        <p>À examiner avant de décider :</p>
+        <ul>
+          <li>le comparatif annoté par l'équipe (<a href="#task-T02">T02</a>) : score visé, fiabilité, coût, délai, charge réelle pour trois personnes ;</li>
+          <li>les propositions mécaniques par stratégie (<a href="#task-T03">T03</a>) : ce qui est commun, ce qui diverge ;</li>
+          <li>l'audit du dépôt <em>fosa-solution</em> (<a href="#task-T04">T04</a>) : ce que notre logiciel sait déjà faire ;</li>
+          <li>les réponses éventuelles des organisateurs (<a href="#task-T01">T01</a>) et l'ordre de grandeur du budget et des délais.</li>
+        </ul>
+        <p class="note-line">La décision écrite — stratégie retenue, justification, conséquences sur la conception — est le livrable de <a href="#task-T05">T05</a>. Tout le reste du planning en découle.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 — Robot et composants -->
+  <section class="section" id="robot" aria-labelledby="titre-robot">
+    <div class="reading">
+      <p class="eyebrow">03 — Robot et composants</p>
+      <h2 id="titre-robot">Concevoir les robots, puis choisir leurs composants</h2>
+      <p class="lead">La logique est simple : d'abord la stratégie, ensuite le robot qui l'applique, ensuite seulement les composants. On n'étudie pas un moteur « dans l'absolu » — on compare ceux qui servent le robot décidé.</p>
+
+      <h3>A. Mécanique et CAD — Mpiaro</h3>
+      <p>Objectif : concevoir les robots correspondant à la stratégie retenue (<a href="#task-T06">T06</a>, <a href="#task-T07">T07</a>, puis finalisation <a href="#task-T15">T15</a>). Les autres membres valident la conception.</p>
+      <ul>
+        <li>Définir l'architecture mécanique et les dimensions du robot</li>
+        <li>Concevoir châssis et locomotion</li>
+        <li>Concevoir le mécanisme de récupération et de dépôt des drapeaux</li>
+        <li>Réaliser les modèles CAD, les assembler et vérifier dimensions et contraintes réglementaires</li>
+        <li>Préparer les dessins techniques pour la fabrication</li>
+      </ul>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th scope="col">Contrainte (règlement v1.0)</th><th scope="col">Conséquence pour le robot</th></tr></thead>
+          <tbody>
+            <tr><td>Robot tenu dans 50 × 50 × 50 cm au départ</td><td>Enveloppe de conception avec marge de mesure</td></tr>
+            <tr><td>Largeur non extensible après le départ</td><td>Tout mécanisme s'ouvre vers l'avant ou vers le haut, jamais sur les côtés</td></tr>
+            <tr><td>Obstacle central : passages de 60 cm, hauteur libre de 50 cm</td><td>Hauteur totale visée ≤ 45 cm, drapeau compris ; largeur contenue</td></tr>
+            <tr><td>Drapeau : 23 cm de haut, corps Ø6 cm, prise utile de 9 cm</td><td>Pince dimensionnée sur cette prise, dépose sans renverser les voisins</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note-line">Comment fonctionne un logiciel CAD ou un châssis n'est pas raconté ici : Mpiaro fait les recherches nécessaires et ne retient que ce qui sert nos modèles.</p>
+
+      <h3>B. Étude et sélection des composants — selon les besoins du robot</h3>
+      <ol class="compact-steps">
+        <li>Choisir la stratégie (<a href="#task-T05">T05</a>)</li>
+        <li>Définir le robot correspondant (<a href="#task-T06">T06</a>)</li>
+        <li>Identifier les composants nécessaires, famille par famille</li>
+        <li>Rechercher plusieurs références par famille</li>
+        <li>Comparer caractéristiques, prix et disponibilités</li>
+        <li>Vérifier les compatibilités (tensions, interfaces, dimensions)</li>
+        <li>Retenir une solution principale et une alternative</li>
+        <li>Préparer le budget et les alternatives en cas de rupture</li>
+      </ol>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th scope="col">Famille</th><th scope="col">À comparer</th><th scope="col">Tâche</th></tr></thead>
+          <tbody>
+            <tr><td>Moteurs et réducteurs</td><td>Couple, vitesse, tension, courant, encodeur, prix, disponibilité</td><td><a href="#task-T08">T08</a></td></tr>
+            <tr><td>Roues et transmissions</td><td>Adhérence sur mousse, diamètre, fixation, masse</td><td><a href="#task-T08">T08</a></td></tr>
+            <tr><td>Drivers moteurs</td><td>Courant admissible, PWM, protections</td><td><a href="#task-T08">T08</a></td></tr>
+            <tr><td>Contrôleurs</td><td>Entrées-sorties, puissance de calcul, écosystème (firmware ou ROS 2)</td><td><a href="#task-T09">T09</a></td></tr>
+            <tr><td>Capteurs et caméras</td><td>Portée, précision, comportement sous l'éclairage de l'arène</td><td><a href="#task-T09">T09</a></td></tr>
+            <tr><td>Batteries et régulateurs</td><td>Capacité, courant, sécurité, transport aérien</td><td><a href="#task-T10">T10</a></td></tr>
+            <tr><td>Servos et mécanismes</td><td>Couple, vitesse, course utile</td><td><a href="#task-T10">T10</a></td></tr>
+            <tr><td>Modules de communication</td><td>Protocole autorisé, portée, latence, fiabilité</td><td><a href="#task-T10">T10</a></td></tr>
+            <tr><td>Matériaux et pièces mécaniques</td><td>Rigidité, masse, disponibilité locale, facilité de fabrication</td><td><a href="#task-T03">T03</a>, <a href="#task-T18">T18</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Chaque étude se termine par le même livrable : <strong>un tableau comparatif sourcé, une recommandation justifiée (solution principale + alternative) et une estimation de coût</strong>. Les caractéristiques détaillées vivent dans les fiches techniques des fabricants — le planning indique quoi chercher, il ne se substitue pas à la recherche.</p>
+
+      <h3>C. Budget et approvisionnement</h3>
+      <p>Johny coordonne le budget ; Edinah contribue sur les composants électroniques, Mpiaro sur les matériaux et la mécanique. Le détail des montants est en section <a href="#budget">Budget</a> ; les commandes par lots sont planifiées en <a href="#task-T17">T17</a> — avec les engagements importants seulement après la confirmation officielle de mi-janvier. Sont prévus : les deux robots, la fabrication locale, l'importation et ses frais, les pièces de rechange, les outils et consommables, et une marge de sécurité.</p>
+    </div>
+  </section>
+
+  <!-- 04 — Système intelligent -->
+  <section class="section" id="systeme-intelligent" aria-labelledby="titre-systeme">
+    <div class="reading">
+      <p class="eyebrow">04 — Système intelligent</p>
+      <h2 id="titre-systeme">Un sous-projet à part entière</h2>
+      <p class="lead">Nous ne partons pas de zéro : au PARC Engineers League 2026 à Dakar, nous avons déjà travaillé avec ROS 2, Gazebo, Nav2, la navigation, la localisation, le RPLIDAR, les AprilTags et la perception. Le premier travail est donc d'<strong>examiner le dépôt <em>fosa-solution</em></strong> et de réutiliser ce qui fonctionne (<a href="#task-T04">T04</a>), plutôt que de tout réinventer.</p>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th scope="col">Domaine</th><th scope="col">Responsable principal</th><th scope="col">Collaboration</th></tr></thead>
+          <tbody>
+            <tr><td>Architecture globale et intégration</td><td>Johny</td><td>Edinah, Mpiaro</td></tr>
+            <tr><td>Navigation et localisation</td><td>Johny</td><td>Edinah</td></tr>
+            <tr><td>Perception</td><td>Edinah</td><td>Johny</td></tr>
+            <tr><td>Communication et télécommande</td><td>Edinah</td><td>Johny</td></tr>
+            <tr><td>Algorithme stratégique et comportements</td><td>Johny</td><td>Edinah</td></tr>
+            <tr><td>Intégration mécanique et interfaces matérielles</td><td>Mpiaro</td><td>Edinah</td></tr>
+            <tr><td>Tests complets des robots</td><td>Tous</td><td>Tous</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note-line">Cette répartition est un point de départ : elle s'adapte à la stratégie retenue et à la difficulté réelle des modules.</p>
+
+      <h3>A. Audit et réutilisation de l'existant</h3>
+      <ul>
+        <li>Examiner le dépôt <em>fosa-solution</em>, package par package</li>
+        <li>Identifier les éléments réutilisables tels quels</li>
+        <li>Identifier les parties à corriger, adapter ou abandonner</li>
+        <li>Préparer une architecture logicielle adaptée à RoboNexus (<a href="#task-T11">T11</a>)</li>
+      </ul>
+      <p class="deliverable">Livrable : inventaire classé des modules et architecture v0 (<a href="#task-T04">T04</a>).</p>
+
+      <h3>B. Navigation et localisation — Johny</h3>
+      <ul>
+        <li>Examiner les modules de navigation existants et les adapter</li>
+        <li>Adapter odométrie et localisation à nos robots</li>
+        <li>Adapter Nav2 si cette architecture est retenue (<a href="#task-T21">T21</a>)</li>
+        <li>Définir objectifs et trajectoires pour l'arène RoboNexus, tester et corriger</li>
+      </ul>
+      <p class="deliverable">Livrable : navigation intégrée, documentée et testée dans les conditions disponibles.</p>
+
+      <h3>C. Perception — Edinah, avec Johny</h3>
+      <ul>
+        <li>Examiner les solutions existantes</li>
+        <li>Étudier comment détecter drapeaux et éléments nécessaires à la stratégie retenue</li>
+        <li>Sélectionner capteurs ou caméras (<a href="#task-T09">T09</a>), développer ou adapter les algorithmes (<a href="#task-T22">T22</a>)</li>
+        <li>Fournir les informations à la navigation et à l'algorithme stratégique ; tester en conditions variées</li>
+      </ul>
+      <p class="note-line">Aucune technologie n'est imposée d'avance (ni AprilTags, ni OpenCV, ni autre) : le choix dépend des règles, de l'environnement et de la stratégie.</p>
+
+      <h3>D. Communication — Edinah, avec validation de Johny</h3>
+      <ul>
+        <li>Communication entre le contrôleur et le robot</li>
+        <li>Télécommande du robot en phase pilotée</li>
+        <li>Communication entre les deux robots et échange des informations tactiques, si la stratégie l'exige</li>
+        <li>Gestion des pertes de communication et failsafe (arrêt sûr) (<a href="#task-T23">T23</a>)</li>
+      </ul>
+      <p class="deliverable">Livrable : liaison testée en portée, latence et fiabilité.</p>
+
+      <h3>E. Algorithme de stratégie et comportement autonome — Johny</h3>
+      <ul>
+        <li>Décomposer la stratégie en comportements exécutables</li>
+        <li>Définir les rôles des deux robots et les priorités de récupération des drapeaux</li>
+        <li>Définir les conditions de déplacement et de dépôt des drapeaux</li>
+        <li>Développer la machine à états : 45 secondes autonomes, transition vers le pilotage manuel, situations d'échec et comportements de secours (<a href="#task-T24">T24</a>)</li>
+      </ul>
+
+      <h3>F. Intégration et simulation — toute l'équipe</h3>
+      <ul>
+        <li>Intégrer navigation, perception, communication et algorithme stratégique</li>
+        <li>Réutiliser Gazebo lorsque c'est pertinent ; créer les scénarios de test</li>
+        <li>Tester les comportements des robots et vérifier la coordination des deux robots (<a href="#task-T25">T25</a>, <a href="#task-T27">T27</a>)</li>
+      </ul>
+      <p class="note-line">Priorité à la réutilisation de l'expérience de Dakar : aucun simulateur ni architecture supplémentaire ne doit ralentir le projet.</p>
+    </div>
+  </section>
+
+  <!-- 05 — Planning -->
+  <section class="section" id="planning" aria-labelledby="titre-planning">
+    <div class="reading wide">
+      <p class="eyebrow">05 — Planning</p>
+      <h2 id="titre-planning">Le calendrier, phase par phase</h2>
+      <p class="lead">Trente et une tâches, chacune avec un responsable, une échéance et un résultat attendu. Ouvre une tâche pour voir ses étapes, ses livrables et ses ressources.</p>
+
+      <div class="toolbar" id="toolbar">
+        <label class="search-box">
+          <span class="sr-only">Rechercher une tâche</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="task-search" placeholder="Rechercher une tâche, un responsable, un livrable…" autocomplete="off">
+        </label>
+        <div class="toolbar-row">
+          <div class="owner-chips" id="owner-chips" role="group" aria-label="Filtrer par responsable">
+            <button type="button" data-owner="" class="on">Tous</button>
+            <button type="button" data-owner="Johny">Johny</button>
+            <button type="button" data-owner="Mpiaro">Mpiaro</button>
+            <button type="button" data-owner="Edinah">Edinah</button>
+            <button type="button" data-owner="Équipe">Équipe</button>
+          </div>
+          <span class="task-count" id="task-count" aria-live="polite"></span>
+          <button type="button" class="ghost-button" id="toggle-all">Tout déplier</button>
+        </div>
+      </div>
+
+      <div id="tasks">
+        <noscript><p>Le planning chronologique ci-dessous demande JavaScript. Ouvre ce fichier dans un navigateur récent.</p></noscript>
+      </div>
+      <p class="empty-state" id="tasks-empty" hidden><strong>Aucune tâche ne correspond.</strong><br>Essaie un autre mot, ou retire le filtre par responsable.</p>
+    </div>
+  </section>
+
+  <!-- 06 — Budget -->
+  <section class="section" id="budget" aria-labelledby="titre-budget">
+    <div class="reading">
+      <p class="eyebrow">06 — Budget</p>
+      <h2 id="titre-budget">Ce que les deux robots devraient coûter</h2>
+      <p class="lead">Trois estimations pour les deux robots, pièces de rechange et marge inclus (hors voyage). Ce sont des <strong>estimations de départ, pas des devis confirmés</strong> : les prix seront vérifiés par l'équipe au fil des études de composants (<a href="#task-T12">T12</a>), puis remplacés par les prix réellement payés (<a href="#task-T17">T17</a>).</p>
+
+      <div class="table-wrap">
+        <table class="data-table budget-table">
+          <thead><tr><th scope="col">Poste (deux robots)</th><th scope="col">Budget minimal</th><th scope="col">Budget recommandé</th><th scope="col">Budget amélioré</th></tr></thead>
+          <tbody>
+            <tr><td>Composants importés</td><td data-label="Minimal">345 USD</td><td data-label="Recommandé">703 USD</td><td data-label="Amélioré">1 226 USD</td></tr>
+            <tr><td>Achats locaux (matériaux, fabrication)</td><td data-label="Minimal">111 USD</td><td data-label="Recommandé">205 USD</td><td data-label="Amélioré">391 USD</td></tr>
+            <tr><td>Transport et droits estimés</td><td data-label="Minimal">69 USD</td><td data-label="Recommandé">211 USD</td><td data-label="Amélioré">429 USD</td></tr>
+            <tr><td>Marge de sécurité (10 %)</td><td data-label="Minimal">52 USD</td><td data-label="Recommandé">112 USD</td><td data-label="Amélioré">205 USD</td></tr>
+            <tr class="total-row"><td><strong>Total</strong></td><td data-label="Minimal"><strong>578 USD</strong></td><td data-label="Recommandé"><strong>1 231 USD</strong></td><td data-label="Amélioré"><strong>2 251 USD</strong></td></tr>
+            <tr class="total-row"><td><strong>Total en MGA</strong> <span class="muted">(1 USD = 4 450 MGA, taux de planification)</span></td><td data-label="Minimal"><strong>2 570 000 MGA</strong></td><td data-label="Recommandé"><strong>5 477 000 MGA</strong></td><td data-label="Amélioré"><strong>10 016 000 MGA</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul>
+        <li><strong>Minimal</strong> : prix bas non vérifiés, sans vision ni émetteur de repli — fonctionnel, avec le moins de marge.</li>
+        <li><strong>Recommandé</strong> : prix médians, vision incluse si la stratégie l'exige, rechange raisonnable.</li>
+        <li><strong>Amélioré</strong> : composants de classe supérieure et rechange étendue.</li>
+      </ul>
+      <p>Sur la base du budget recommandé, la stratégie B (Raid) coûte environ <strong>+15 %</strong> et la stratégie C (Forteresse) environ <strong>+10 %</strong> par rapport à A. Les frais de livraison et d'importation, les pièces de rechange, les outils et la marge sont inclus dans ces totaux ; le détail par poste se construit dans la tâche <a href="#task-T12">T12</a>, à partir des composants réellement sélectionnés.</p>
+      <p class="note-line">Responsabilité : Johny coordonne le budget, Edinah les composants électroniques, Mpiaro les matériaux et la mécanique. Le taux de change et chaque prix seront actualisés avant commande.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="reading">
+    <p><strong>RoboNexus 2027 — planning de préparation de l'équipe FOSA.</strong> Compétition : RoboNexus World Championship 2027, Tactical Capture the Flag, KFUPM (Dhahran), 20–22 mars 2027. Règlement de référence : v1.0. Site officiel : <a href="https://robonexus.org">robonexus.org</a> — contact : RoboNexus@kfupm.edu.sa.</p>
+    <p class="muted">Les montants du budget sont des estimations à vérifier auprès des fournisseurs réellement disponibles. Site statique : ouvre <em>index.html</em>, aucune connexion requise.</p>
+  </div>
+</footer>
+
+<button type="button" class="back-top" id="back-top" aria-label="Revenir en haut de page" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+</button>
+
+<script src="js/plan-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
