@@ -88,6 +88,7 @@ strong{font-weight:640}
 .data-table td{padding:.72rem 1rem;border-bottom:1px solid var(--line);vertical-align:top}
 .data-table tbody tr:last-child td{border-bottom:0}
 .data-table .total-row td{background:var(--soft)}
+.th-short{display:none}
 .budget-table td:not(:first-child){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .budget-table th:not(:first-child){text-align:right}
 
@@ -233,6 +234,28 @@ strong{font-weight:640}
   .data-table td{overflow-wrap:anywhere}
   .budget-table td{overflow-wrap:normal}
   .data-table th{white-space:normal}
+  /* en-têtes courts sur mobile + largeurs de colonnes maîtrisées (la 1re colonne garde l'espace) */
+  .th-long{display:none}
+  .th-short{display:inline}
+  .repart-table{table-layout:fixed}
+  .repart-table th{font-size:.72rem;letter-spacing:.04em}
+  .repart-table th:nth-child(1){width:42%}
+  .repart-table th:nth-child(2){width:30%}
+  .repart-table th:nth-child(3){width:28%}
+  .contrainte-table{table-layout:fixed}
+  .contrainte-table th:nth-child(1){width:42%}
+  .contrainte-table th:nth-child(2){width:58%}
+  .comp-table{table-layout:fixed;font-size:.87rem}
+  .comp-table th{font-size:.72rem;letter-spacing:.04em}
+  .comp-table th:nth-child(1){width:36%}
+  .comp-table th:nth-child(2){width:42%}
+  .comp-table th:nth-child(3){width:22%}
+  .comp-table td:first-child{overflow-wrap:normal}
+  .video-table{table-layout:fixed;font-size:.88rem}
+  .video-table td{overflow-wrap:normal}
+  .video-table th:nth-child(1){width:25%}
+  .video-table th:nth-child(2){width:32%}
+  .video-table th:nth-child(3){width:43%}
   /* budget : tableau transformé en liste étiquetée, aucun défilement horizontal */
   .budget-table thead{display:none}
   .budget-table,.budget-table tbody{display:block}
