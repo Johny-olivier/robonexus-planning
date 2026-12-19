@@ -60,7 +60,7 @@
 
       <h2>Les grandes étapes</h2>
       <ol class="steps-overview">
-        <li><a href="#phase-1"><strong>21–27 décembre — Choisir notre stratégie.</strong></a> Comprendre les règles essentielles, comparer les trois approches, auditer notre travail antérieur, décider ensemble. (Démarrage le 21 : le 20 est un jour de voyage.)</li>
+        <li><a href="#phase-1"><strong>21–27 décembre — Choisir notre stratégie.</strong></a> Comprendre les règles essentielles, comparer les trois approches, auditer notre travail antérieur, décider ensemble. (Démarrage le 21 déc 2026.)</li>
         <li><a href="#phase-2"><strong>28 décembre–7 janvier — Concevoir et préparer la vidéo.</strong></a> Architecture du robot, premiers CAD, composants comparés, premier budget — puis la vidéo d'évaluation.</li>
         <li><a href="#phase-3"><strong>8–20 janvier — Finaliser et commander.</strong></a> CAD final, schémas électroniques, budget actualisé, commandes par lots après la confirmation officielle de mi-janvier.</li>
         <li><a href="#phase-4"><strong>20 janvier–28 février — Fabriquer et développer.</strong></a> Deux robots construits et programmés ; premier robot opérationnel vers le 22 février, le second vers le 28 février.</li>
@@ -112,7 +112,7 @@
           <div><h4>Forces</h4><ul><li>Un seul design en deux exemplaires : fabrication simple, pièces communes</li><li>Fiabilité élevée, peu de réglages fins</li><li>La moins chère et la plus rapide à réaliser</li></ul></div>
           <div><h4>Risques</h4><ul><li>La moins ambitieuse des trois</li><li>Face à un adversaire qui vole beaucoup, chaque drapeau perdu coûte un écart net de 6 points</li></ul></div>
         </div>
-        <p class="strategy-meta"><strong>Conséquences sur la conception :</strong> plateforme commune, rapport de réduction unique, pas de lest, vision facultative. <span class="muted">Coût estimé (budget recommandé) : 1 231 USD. Risque d'échec : faible. Potentiel estimé : ~17 points (modèle non testé).</span></p>
+        <p class="strategy-meta"><strong>Conséquences sur la conception :</strong> plateforme commune, rapport de réduction unique, pas de contrepoids, vision facultative. <span class="muted">Coût estimé (budget recommandé) : 1 231 USD. Risque d'échec : faible. Potentiel estimé : ~17 points (modèle non testé).</span></p>
       </article>
 
       <article class="strategy">
@@ -120,13 +120,13 @@
         <h3>Raid</h3>
         <dl class="strategy-grid">
           <div><dt>Principe</dt><dd>Maximiser les écarts nets de +6 : voler vite, y compris pendant les 45 premières secondes autonomes (5 points par vol réussi à ce moment-là).</dd></div>
-          <div><dt>Rôle de chaque robot</dt><dd>Un « Raider » léger et rapide (profil bas, caméra) qui enchaîne les vols, et un robot standard qui range ses drapeaux et reprend ce qui a été volé. En autonome, le Raider tente deux vols pendant que l'autre range.</dd></div>
+          <div><dt>Rôle de chaque robot</dt><dd>Un « Robot Voleur » léger et rapide (profil bas, caméra) qui enchaîne les vols, et un robot standard qui range ses drapeaux et reprend ce qui a été volé. En autonome, le Robot Voleur tente deux vols pendant que l'autre range.</dd></div>
         </dl>
         <div class="strategy-lists">
           <div><h4>Forces</h4><ul><li>Le plus fort potentiel de score : chaque vol réussi pèse trois fois un rangement</li><li>Capacité visée : cinq vols et quatre drapeaux propres</li></ul></div>
           <div><h4>Risques</h4><ul><li>Risque d'échec élevé : pénalités, vols ratés, robot immobilisé</li><li>La perception doit fonctionner sous l'éclairage de l'arène — difficile à tester sans adversaire</li><li>Exige une bonne maîtrise logicielle (vision, machine à états)</li></ul></div>
         </div>
-        <p class="strategy-meta"><strong>Conséquences sur la conception :</strong> deux robots différents, caméra et perception nécessaires, mécanique de préhension plus rapide. <span class="muted">Coût estimé : ~1 415 USD (+15 %). Risque d'échec : élevé. Potentiel estimé : ~23 points (modèle non testé).</span></p>
+        <p class="strategy-meta"><strong>Conséquences sur la conception :</strong> deux robots différents, caméra et perception nécessaires, mécanique d'attrapage plus rapide. <span class="muted">Coût estimé : ~1 415 USD (+15 %). Risque d'échec : élevé. Potentiel estimé : ~23 points (modèle non testé).</span></p>
       </article>
 
       <article class="strategy">
@@ -134,13 +134,13 @@
         <h3>Forteresse</h3>
         <dl class="strategy-grid">
           <div><dt>Principe</dt><dd>Interdire les vols : un robot lourd, bas et proche de ses zones range en sécurité, reprend les drapeaux volés et tient la défense.</dd></div>
-          <div><dt>Rôle de chaque robot</dt><dd>Un robot « Warden » lourd au centre de gravité très bas, qui garde et reprend ; un robot standard qui range puis tente un vol opportuniste en fin de match. En autonome, chacun range deux drapeaux.</dd></div>
+          <div><dt>Rôle de chaque robot</dt><dd>Un robot « Gardien » lourd au centre de gravité très bas, qui garde et reprend ; un robot standard qui range puis tente un vol opportuniste en fin de match. En autonome, chacun range deux drapeaux.</dd></div>
         </dl>
         <div class="strategy-lists">
           <div><h4>Forces</h4><ul><li>Bonne fiabilité mécanique</li><li>Réduit le score d'un adversaire offensif en reprenant ses vols</li></ul></div>
           <div><h4>Risques</h4><ul><li>Inutile si l'adversaire ne vole pas</li><li>La garde passive est limitée par le règlement (pénalités R-05 et R-06) : la défense doit rester mobile</li><li>Le robot lourd consomme davantage</li></ul></div>
         </div>
-        <p class="strategy-meta"><strong>Conséquences sur la conception :</strong> deux masses et deux rapports de réduction différents, lest bas, pince renforcée pour le Warden. <span class="muted">Coût estimé : ~1 354 USD (+10 %). Risque d'échec : moyen. Potentiel estimé : ~18 points (modèle non testé).</span></p>
+        <p class="strategy-meta"><strong>Conséquences sur la conception :</strong> deux masses et deux rapports de réduction différents, contrepoids bas, pince renforcée pour le Gardien. <span class="muted">Coût estimé : ~1 354 USD (+10 %). Risque d'échec : moyen. Potentiel estimé : ~18 points (modèle non testé).</span></p>
       </article>
 
       <div class="decision-box">

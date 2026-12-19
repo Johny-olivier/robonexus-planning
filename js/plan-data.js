@@ -5,7 +5,7 @@ window.PLAN = {
   phases: [
     {
       n: "Stratégie et préparation", s: "2026-12-21", e: "2026-12-27",
-      intro: "Comprendre l'essentiel du règlement, comparer les trois stratégies et choisir ensemble — avant de concevoir. Le démarrage est fixé au 21 décembre : le 20 est un jour de voyage pour Johny.",
+      intro: "Comprendre l'essentiel du règlement, comparer les trois stratégies et choisir ensemble — avant de concevoir. Le démarrage est fixé au 22 décembre : le 20 et 21 déc sont des jours de voyage.",
       results: ["Règles essentielles comprises et questions prioritaires envoyées", "Trois stratégies comparées avec les critères de l'équipe", "Propositions mécaniques par stratégie", "Audit du dépôt fosa-solution : ce qui est réutilisable", "Décision de stratégie prise en réunion le 27 décembre"]
     },
     {
